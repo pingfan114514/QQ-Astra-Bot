@@ -1,0 +1,28 @@
+# 本站配置、密钥和安装锁
+/app-config.php*
+/setup.lock
+.env
+.env.*
+
+# 只保留随源码提供的访问保护文件
+/storage/*
+!/storage/.htaccess
+!/storage/index.php
+
+# 每个成员的备用回调副本
+/qq-*.php
+!/qq-hook.php
+
+# 本地日志、备份和编辑器文件
+*.log
+*.tmp
+*.bak
+*.zip
+*.sql
+*.pem
+*.key
+*~
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
